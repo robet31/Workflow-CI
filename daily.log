@@ -1,1 +1,1 @@
-fix: resolve undefined variable on session - 2026-12-21
+fix: prevent crash on malformed request - 2026-12-22
